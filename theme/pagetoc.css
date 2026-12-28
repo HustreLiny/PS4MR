@@ -135,15 +135,25 @@
     overflow-wrap: break-word;
 }
 
-.pagetoc-content a:hover {
-    background: var(--theme-hover);
-    border-left-color: var(--links);
+.content .pagetoc-content a,
+.content .pagetoc-content a:link,
+.content .pagetoc-content a:visited {
+    color: var(--fg);
 }
 
-.pagetoc-content a.active {
+.content .pagetoc-content a:hover,
+.content .pagetoc-content a:focus-visible {
     background: var(--theme-hover);
     border-left-color: var(--links);
-    color: var(--links);
+    color: var(--fg);
+}
+
+.content .pagetoc-content a.active,
+.content .pagetoc-content a.active:link,
+.content .pagetoc-content a.active:visited {
+    background: var(--theme-hover);
+    border-left-color: var(--links);
+    color: var(--fg);
     font-weight: 500;
 }
 
